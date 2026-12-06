@@ -7,7 +7,7 @@ from .io import load_records, record_from_dict
 from .mask import Masker, MaskResult, mask_text, unmask
 from .rules import RULES, Checker, Finding, Record, RecordResult, check_record
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "ABResult",

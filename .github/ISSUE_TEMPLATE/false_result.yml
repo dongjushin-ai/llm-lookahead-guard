@@ -1,0 +1,30 @@
+name: False positive / false negative
+description: A rule fired on harmless text, or missed a real leak.
+labels: [rules]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - False positive (flagged, but not a leak)
+        - False negative (a leak that was not flagged)
+    validations:
+      required: true
+  - type: input
+    id: rule
+    attributes:
+      label: Rule
+      placeholder: e.g. LAG101
+  - type: textarea
+    id: sample
+    attributes:
+      label: Smallest prompt or response that reproduces it
+      description: Remove anything private. Include as_of and model if they matter.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is wrong

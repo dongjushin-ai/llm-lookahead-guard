@@ -129,7 +129,7 @@ n=200  raw=1.000  masked=0.570  gap=+0.430 (95% CI +0.361 to +0.499)
 
 ## 기여
 
-가장 반가운 기여는 `src/lookahead_guard/data/model_cutoffs.json` 수정·추가(벤더 문서 출처 포함), `lexicon.py`의 날짜 있는 사건 추가, 실제 사례의 거짓 양성/음성 이슈입니다.
+가장 반가운 기여는 `src/lookahead_guard/data/model_cutoffs.json` 수정·추가(벤더 문서 출처 포함), `lexicon.py`의 날짜 있는 사건 추가, 실제 사례의 거짓 양성/음성 이슈입니다. 개발 환경은 [CONTRIBUTING.md](CONTRIBUTING.md), 변경 이력은 [CHANGELOG.md](CHANGELOG.md)를 보세요.
 
 ## 라이선스와 고지
 

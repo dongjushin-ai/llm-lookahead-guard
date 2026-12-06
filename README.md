@@ -154,7 +154,7 @@ They work well together. Use a point-in-time harness to run new experiments safe
 
 ## Contributing
 
-The most useful contributions are corrections and additions to `src/lookahead_guard/data/model_cutoffs.json` (cite the vendor page), new dated events in `lexicon.py`, and real-world false positives or false negatives as issues.
+The most useful contributions are corrections and additions to `src/lookahead_guard/data/model_cutoffs.json` (cite the vendor page), new dated events in `lexicon.py`, and real-world false positives or false negatives as issues. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, and [CHANGELOG.md](CHANGELOG.md) for release history.
 
 ## License and disclaimer
 

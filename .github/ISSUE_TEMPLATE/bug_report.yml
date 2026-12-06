@@ -1,0 +1,24 @@
+name: Bug report
+description: The CLI or Python API crashes or behaves wrongly.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command or code you ran, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: Paste the full output or traceback.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `lookahead-guard --version` and `python --version`.
+    validations:
+      required: true
