@@ -1,0 +1,29 @@
+name: Model cutoff correction
+description: A training cutoff is wrong or missing.
+labels: [cutoffs]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model ID
+      placeholder: e.g. gpt-4o-2024-08-06
+    validations:
+      required: true
+  - type: input
+    id: cutoff
+    attributes:
+      label: Correct cutoff
+      placeholder: e.g. 2023-10
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Vendor page that states it
+      description: An official vendor page, not a blog or leaderboard.
+    validations:
+      required: true
+  - type: textarea
+    id: stated
+    attributes:
+      label: Exact wording on that page

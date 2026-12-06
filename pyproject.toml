@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "llm-lookahead-guard"
-version = "0.1.0"
+version = "0.1.1"
 description = "Lint LLM backtest prompts and logs for look-ahead (temporal contamination) leakage. Offline, zero dependencies."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "DockY" }]
+authors = [{ name = "Dongju Shin (DockY)" }]
 requires-python = ">=3.9"
 dependencies = []
 keywords = ["llm", "backtest", "look-ahead bias", "lookahead", "temporal contamination", "finance", "lint", "data leakage"]
