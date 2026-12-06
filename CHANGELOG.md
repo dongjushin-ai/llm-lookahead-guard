@@ -13,6 +13,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Added
 - `CHANGELOG.md`, `CONTRIBUTING.md`, issue templates (bug, false positive/negative, model cutoff correction) and a pull request template.
+- CI and release workflows pin `ubuntu-24.04`: `ubuntu-latest` moved to 26.04, which has no Python 3.9 for `setup-python`.
 - A test that keeps the version in `pyproject.toml` and `lookahead_guard.__version__` in sync, so a release tag cannot fail on a mismatch.
 
 ## [0.1.0] - 2026-10-18
